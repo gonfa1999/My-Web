@@ -1,91 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gonzalo tryouts.</title>
-    <link rel="stylesheet" href="../styles/style.css">
-    </head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Proyectos académicos y trabajos de robótica, percepción 3D, ROS, visión por computador y automatización de Gonzalo Ferrando."><title>Proyectos | Gonzalo Ferrando</title><link rel="stylesheet" href="../styles/style.css"></head>
 <body>
-    <header>
-        <h1>Página web de Gonzalo</h1>
-        <nav>
-          <a href="../index.html">Principal</a>
-          <a href="planes.html">Planes</a>
-          <a href="sobre-mi.html">Sobre mí</a>
-          <a href="contactos.html">Contacto</a>
-        </nav>
-      </header>
-
-
-
-  <section id="trabajos">
-    <h1>Mis trabajos</h1>
-    <p>Aquí están mis trabajos finde grado y máster.</p>
-    <ul>
-      <li>TFG: <a href="http://rua.ua.es/dspace/handle/10045/115948" target="_blank">Segmentación de objetos 3D para tareas de interacción con robots. </a> </li>
-      <li>TFM: <a href="https://drive.google.com/file/d/1pHS67J8DL6EQv5swCG9qbdIBR0RCkAcB/view?usp=share_link" target="_blank">Myoelectric control using the Temi robot. </a></li>
-    </ul>
-  </section>
-  <section id="publicaciones">
-    <h1>Mis publicaciones en Linkedin</h1>
-    <p>Aquí puedes ver mis trabajos, enlaces y vídeos que he hecho durante mi periodo educativo y tras él.</p>
-    <ul>
-      <li>El vídeo es el resultado de la segunda práctica de la asignatura de Sistemas de Percepción del Máster en Automática y Robótica, la cual consiste en analizar
-      y seleccionar el mejor detector de objetos 3D que haga uso de características locales. El problema básico a resolver es simple, tengo un conjunto de vistas
-      de objetos ya identificados y una vista de una escena donde pueden aparecer uno o más de estos objetos.
-
-      En el vídeo se muestran dos sistemas de referencia, uno fijo y otro que se va moviendo. El que se mueve es el del objeto detectado,
-      en este caso es la mano del docente de la asignatura que aparece en el vídeo.
-
-      Para el desarrollo de la práctica se han hecho uso del lenguaje de programación de C++, la librería Point Cloud Library para el tratamiento de nubes de puntos y el registro de pares de nubes. También, se hace uso del framework de ROS y de la librería tf para crear las coordenadas y orientación del objeto detectado en la escena y publicarlo en un topic. 
-      Todo este proceso se realiza en un nodo de ROS y luego se publica en diferentes topics los resultados obtenidos para usar Rviz para visualizarlos. Video: <a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_robaejtica-ros-c-activity-6929749054012723200-CZCA?utm_source=share&utm_medium=member_desktop&rcm=ACoAACp45AsB-m2HfFfL57hyDl7M0-CO3dcS5wk
-      " target="_blank">Resultado.</a> </li>
-      <li>Este vídeo es el resultado de la primera práctica de la asignatura de Sistemas de Percepción del Máster en Automática y Robótica, la cual consiste en hacer un “bot” que sea capaz de jugar a un juego relativamente simple usando las herramientas de visión vistas en la asignatura. Habrá que hacer un uso intensivo de ROS para las diferentes partes de captura, procesamiento y ejecución de las acciones. 
-
-      El juego elegido para es el 2048. El juego se basa en ir juntando parejas e ir acumulando el máximo de números posibles y se lo considera como un rompecabezas de deslizamiento.
-
-      Para el desarrollo de la práctica se ha hecho uso del lenguaje de Python y librerías como OpenCV para hacer la extracción de características y detectores, recortes y procesos necesarios para umbralizar las imágenes, etc. También de la librería autopy para hacer recortes de pantalla y eventos de ratón para que el proceso del juego fuera automático, todo esto en combinación con las herramientas que proporciona el framework de ROS.
-      Video: <a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_python-ros-opencv-activity-6896730075749044224-zlcQ?utm_source=share&utm_medium=member_desktop&rcm=ACoAACp45AsB-m2HfFfL57hyDl7M0-CO3dcS5wk" target="_blank">Resultado. </a></li>
-
-      <li>En este video muestro el resultado del proyecto práctico planteado para la asignatura de Robótica de Servicios, el cual lo realicé con Maria Poveda, Óscar Albujer y Fernando Larrosa Marín.
-
-      La finalidad del diseño de esta aplicación, es la navegación autónoma de los robots llamados Turtlebots como herramienta 
-      para el contacto con los pacientes en las plantas de los hospitales a la hora de proporcionar alimentos como agua, o 
-      las medicinas correspondientes, o recoger algunos residuos. La creación de un robot celador para hospitales se ha desarrollado
-      mediante la simulación de un Turtlebot mediante el entorno de ROS llamado Gazebo. También, se ha usado Python para implementar 
-      los programas necesarios y usar Tkinter, que está incluida por defecto en la librería estándar de Python, para desarrollar la interfaz para poder 
-      comunicarse con el robot. Video: <a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_python-robots-video-activity-6831508197233197056--to3?utm_source=share&utm_medium=member_desktop&rcm=ACoAACp45AsB-m2HfFfL57hyDl7M0-CO3dcS5wk" target="_blank">Resultado. </a></li>
-
-
-      <li>En este nuevo video, muestro la práctica final de la asignatura Programación de Robots realizada con mi compañero Dario Peñin.
-      El objetivo de esta práctica es aprender a programar una célula de paletizado completa mediante la aplicación RobotStudio y mediante el lenguaje RAPID. Para ello, se implementarán lógicas de control de flujo, mientras que por otro lado, se realizará una serie animaciones dinámicas basadas en simuladores. Video: <a href=" https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_robots-activity-6825705631211638785-UJsI?utm_source=share&utm_medium=member_desktop&rcm=ACoAACp45AsB-m2HfFfL57hyDl7M0-CO3dcS5wk" target="_blank"> Resultado. </a></li>
-      <li>Este video es el proyecto práctico de la asignatura de Manipuladores, donde hablo y muestro un robot manipulador modelado con ficheros URDF y ROS. Haciendo uso de Rviz y Gazebo se puede visualizar y simular. Para el control del robot se ejecuta un movimiento "pick&place" realizado en un programa de Python con ayuda del asistente de MoveIt de ROS. 
-
-        Para realizar esta práctica no se ha escogido un robot ya existente, sino que se ha decidido crearlo desde cero y dotarle de la forma que es más conveniente para la realización de la tarea propuesta, en un principio se planteó hacer un brazo robótico como el modelo propuesto durante la realización de las sesiones de prácticas, pero durante la realización de estas surgió una idea y se planteó de hacer un brazo robótico manipulador que está incluido en una cinta para poder tener más rango de movimiento, como los robots que hay en varias farmacias para poder coger los fármacos y dárselos a los farmacéuticos o como los que hay en diferentes fábricas, ahorrándoles tiempo y haciendo dicha tarea de manera eficiente y rápida. Video: <a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_robots-python-ros-activity-6820413188987727872-1Nsx?utm_source=share&utm_medium=member_desktop&rcm=ACoAACp45AsB-m2HfFfL57hyDl7M0-CO3dcS5wk" target="_blank">Resultado. </a></li> 
-      
-        <li>Este video que he publicado es una muestra de una de las prácticas que he realizado durante mi formación en el grado en Ingeniería Robótica, exactamente de la asignatura de Robots Móviles. 
-
-          Esta práctica la he realizado con mis compañeros Óscar Albujer y Dario Peñín donde hacemos uso de ROS, Gazebo, Python y OpenCV. El objetivo es poder simular un museo virtual con la intención de controlar un robot e ir mostrando información de monumentos mediante QR's.. Video: <a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_este-video-que-he-publicado-es-una-muestra-activity-6817097110928793600-TBlz?utm_source=share&utm_medium=member_desktop&rcm=ACoAACp45AsB-m2HfFfL57hyDl7M0-CO3dcS5wk" target="_blank">Resultado. </a></li>
-      
-      </ul>
-  </section>
-
-  
-  <footer class="footer">
-    <div class="footer-left">
-      <h3>Gonzalo's tryouts.</h3>
-    </div>
-    <div class="footer-center">
-      <p>📍El Campello, Alicante</p>
-    </div>
-    <div class="footer-right">
-      <p><strong>Gonzalo Ferrando Alonso</strong></p>
-      <p>📞 +34 628 38 07 51</p>
-      <p>📧 gonfa1999@gmail.com</p>
-    </div>
-  </footer>
-
-
-</body>
-</html>
+<header class="site-header"><a class="brand" href="../index.html">GF<span>.</span></a><nav aria-label="Navegación principal"><a href="../index.html" data-es="Inicio" data-en="Home">Inicio</a><a href="planes.html" aria-current="page" data-es="Proyectos" data-en="Projects">Proyectos</a><a href="sobre-mi.html" data-es="Sobre mí" data-en="About me">Sobre mí</a><a href="contactos.html" data-es="Contacto" data-en="Contact">Contacto</a></nav><button class="language-toggle" type="button" data-language-toggle>EN</button></header>
+<main class="page-main">
+<section class="page-hero"><p class="eyebrow">SELECTED WORK / 02</p><h1><span class="lang-es">Proyectos</span><span class="lang-en" hidden>Projects</span></h1><p class="page-lead"><span class="lang-es">Una selección de proyectos académicos y experimentos prácticos desarrollados durante mi formación en robótica.</span><span class="lang-en" hidden>A selection of academic projects and practical experiments developed during my robotics studies.</span></p></section>
+<section class="content-section"><p class="eyebrow">01 — ACADEMIC RESEARCH</p><h2><span class="lang-es">Trabajos de fin de estudios</span><span class="lang-en" hidden>Thesis projects</span></h2><div class="project-grid">
+<article class="project-card"><span class="project-type">BACHELOR'S THESIS</span><h3><span class="lang-es">Segmentación de objetos 3D para tareas de interacción con robots</span><span class="lang-en" hidden>3D object segmentation for robot interaction tasks</span></h3><p><span class="lang-es">Trabajo de Fin de Grado centrado en la segmentación de objetos 3D para su aplicación en tareas de interacción robótica.</span><span class="lang-en" hidden>Bachelor's thesis focused on 3D object segmentation for robotic interaction tasks.</span></p><a href="http://rua.ua.es/dspace/handle/10045/115948" target="_blank" rel="noopener noreferrer"><span class="lang-es">Consultar trabajo</span><span class="lang-en" hidden>Read thesis</span> ↗</a></article>
+<article class="project-card"><span class="project-type">MASTER'S THESIS</span><h3>Myoelectric control using the Temi robot</h3><p><span class="lang-es">Trabajo de Fin de Máster que explora el control mioeléctrico aplicado a la interacción con el robot temi.</span><span class="lang-en" hidden>Master's thesis exploring myoelectric control applied to interaction with the temi robot.</span></p><a href="https://drive.google.com/file/d/1pHS67J8DL6EQv5swCG9qbdIBR0RCkAcB/view?usp=share_link" target="_blank" rel="noopener noreferrer"><span class="lang-es">Consultar trabajo</span><span class="lang-en" hidden>Read thesis</span> ↗</a></article>
+</div></section>
+<section class="content-section"><p class="eyebrow">02 — PRACTICAL PROJECTS</p><h2><span class="lang-es">Proyectos y demostraciones</span><span class="lang-en" hidden>Projects & demos</span></h2><div class="project-list">
+<article class="project-row"><div class="project-meta">01 / 3D PERCEPTION · ROS · C++</div><div><h3><span class="lang-es">Detección y reconocimiento de objetos 3D</span><span class="lang-en" hidden>3D object detection and recognition</span></h3><p class="lang-es">Práctica de Sistemas de Percepción del Máster en Automática y Robótica. El objetivo era analizar y seleccionar un detector de objetos 3D basado en características locales, a partir de vistas de objetos conocidos y una escena en la que podían aparecer uno o varios de ellos. El desarrollo utilizó C++, Point Cloud Library (PCL) para procesar y registrar nubes de puntos, ROS y tf para calcular y publicar la posición y orientación del objeto detectado. Los resultados se visualizaron con RViz.</p><p class="lang-en" hidden>Master's course project in Perception Systems. The goal was to evaluate and select a 3D object detector based on local features, matching known object views against a scene containing one or more objects. The implementation used C++, Point Cloud Library (PCL) for point-cloud processing and registration, and ROS with tf to calculate and publish the detected object's position and orientation. Results were visualised in RViz.</p><a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_robaejtica-ros-c-activity-6929749054012723200-CZCA" target="_blank" rel="noopener noreferrer"><span class="lang-es">Ver demostración en LinkedIn</span><span class="lang-en" hidden>Watch demo on LinkedIn</span> ↗</a></div></article>
+<article class="project-row"><div class="project-meta">02 / COMPUTER VISION · PYTHON · ROS</div><div><h3>2048 — Vision-based game-playing bot</h3><p class="lang-es">Proyecto de Sistemas de Percepción: desarrollo de un bot capaz de jugar automáticamente al 2048. Se utilizaron Python y OpenCV para la captura y el procesamiento de imágenes, extracción de características, detección y umbralización. La automatización de capturas de pantalla y eventos de ratón se realizó con autopy, integrándolo todo mediante ROS.</p><p class="lang-en" hidden>Perception Systems project: development of a bot able to play 2048 automatically. Python and OpenCV were used for image capture and processing, feature extraction, detection and thresholding. Screen capture and mouse events were automated with autopy, integrating the workflow through ROS.</p><a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_python-ros-opencv-activity-6896730075749044224-zlcQ" target="_blank" rel="noopener noreferrer"><span class="lang-es">Ver demostración en LinkedIn</span><span class="lang-en" hidden>Watch demo on LinkedIn</span> ↗</a></div></article>
+<article class="project-row"><div class="project-meta">03 / SERVICE ROBOTICS · PYTHON · GAZEBO</div><div><h3><span class="lang-es">Robot de asistencia hospitalaria</span><span class="lang-en" hidden>Hospital assistance robot</span></h3><p class="lang-es">Proyecto realizado junto con Maria Poveda, Óscar Albujer y Fernando Larrosa Marín. Se simuló un TurtleBot en Gazebo para explorar la navegación autónoma de robots de servicio en plantas hospitalarias, con tareas como transportar agua o medicación y recoger residuos. Se utilizó ROS y Python para la lógica del robot y Tkinter para desarrollar la interfaz de comunicación.</p><p class="lang-en" hidden>Project developed with Maria Poveda, Óscar Albujer and Fernando Larrosa Marín. A TurtleBot was simulated in Gazebo to explore autonomous navigation for hospital service robots, including tasks such as delivering water or medication and collecting waste. ROS and Python were used for robot logic, with Tkinter for the communication interface.</p><a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_python-robots-video-activity-6831508197233197056--to3" target="_blank" rel="noopener noreferrer"><span class="lang-es">Ver demostración en LinkedIn</span><span class="lang-en" hidden>Watch demo on LinkedIn</span> ↗</a></div></article>
+<article class="project-row"><div class="project-meta">04 / INDUSTRIAL ROBOTICS · ROBOTSTUDIO</div><div><h3><span class="lang-es">Célula de paletizado con RobotStudio</span><span class="lang-en" hidden>RobotStudio palletising cell</span></h3><p class="lang-es">Práctica final de Programación de Robots realizada con Dario Peñin. El objetivo fue programar una célula de paletizado completa mediante RobotStudio y el lenguaje RAPID, implementando lógica de control de flujo y animaciones dinámicas basadas en simulación.</p><p class="lang-en" hidden>Final project for Robot Programming, developed with Dario Peñin. The goal was to program a complete palletising cell using RobotStudio and RAPID, implementing flow-control logic and simulation-based dynamic animations.</p><a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_robots-activity-6825705631211638785-UJsI" target="_blank" rel="noopener noreferrer"><span class="lang-es">Ver demostración en LinkedIn</span><span class="lang-en" hidden>Watch demo on LinkedIn</span> ↗</a></div></article>
+<article class="project-row"><div class="project-meta">05 / MANIPULATION · URDF · MOVEIT</div><div><h3><span class="lang-es">Robot manipulador con movimiento pick & place</span><span class="lang-en" hidden>Robotic manipulator with pick & place motion</span></h3><p class="lang-es">Diseño de un robot manipulador propio descrito mediante ficheros URDF y desarrollado con ROS. Se utilizaron RViz y Gazebo para visualizar y simular el modelo, y MoveIt junto con Python para ejecutar un movimiento pick & place. El diseño planteó un brazo manipulador integrado en una cinta para ampliar su rango de movimiento, inspirado en aplicaciones industriales y farmacéuticas.</p><p class="lang-en" hidden>Design of a custom robotic manipulator described with URDF files and developed using ROS. RViz and Gazebo were used to visualise and simulate the model, while MoveIt and Python enabled a pick & place motion. The concept featured a manipulator arm integrated into a conveyor to extend its range of motion, inspired by industrial and pharmaceutical applications.</p><a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_robots-python-ros-activity-6820413188987727872-1Nsx" target="_blank" rel="noopener noreferrer"><span class="lang-es">Ver demostración en LinkedIn</span><span class="lang-en" hidden>Watch demo on LinkedIn</span> ↗</a></div></article>
+<article class="project-row"><div class="project-meta">06 / MOBILE ROBOTICS · ROS · GAZEBO</div><div><h3><span class="lang-es">Museo virtual con robot móvil</span><span class="lang-en" hidden>Virtual museum with a mobile robot</span></h3><p class="lang-es">Proyecto de la asignatura de Robots Móviles, realizado con Óscar Albujer y Dario Peñín. Se simuló un museo virtual en el que un robot podía desplazarse y mostrar información sobre monumentos mediante códigos QR. Se utilizaron ROS, Gazebo, Python y OpenCV.</p><p class="lang-en" hidden>Mobile Robotics course project developed with Óscar Albujer and Dario Peñín. A virtual museum was simulated, where a robot could navigate and display information about monuments using QR codes. The project used ROS, Gazebo, Python and OpenCV.</p><a href="https://www.linkedin.com/posts/gonzalo-ferrando-alonso-54b77817a_este-video-que-he-publicado-es-una-muestra-activity-6817097110928793600-TBlz" target="_blank" rel="noopener noreferrer"><span class="lang-es">Ver demostración en LinkedIn</span><span class="lang-en" hidden>Watch demo on LinkedIn</span> ↗</a></div></article>
+</div></section>
+<section class="cta-band"><div><p class="eyebrow">MORE INFORMATION</p><h2><span class="lang-es">¿Quieres conocer más sobre mi experiencia?</span><span class="lang-en" hidden>Want to learn more about my experience?</span></h2></div><a class="button button-light" href="sobre-mi.html"><span class="lang-es">Ver perfil</span><span class="lang-en" hidden>View profile</span> ↗</a></section>
+</main>
+<footer class="site-footer"><a class="brand brand-light" href="../index.html">GF<span>.</span></a><p>Software & Robotics Engineer</p><div><a href="contactos.html"><span class="lang-es">Contacto</span><span class="lang-en" hidden>Contact</span></a><span>© <span data-current-year>2026</span> Gonzalo Ferrando</span></div></footer><script src="../script.js"></script>
+</body></html>
