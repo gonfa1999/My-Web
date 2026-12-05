@@ -42,4 +42,4 @@ The website is published with GitHub Pages. Changes pushed to the configured pub
 ## Author
 
 **Gonzalo Ferrando**  
-[GitHub](https://github.com/HarryF6) · [LinkedIn](https://www.linkedin.com/in/gonzalo-ferrando-alonso-54b77817a/)
+[GitHub](https://github.com/gonfa1999) · [LinkedIn](https://www.linkedin.com/in/gonzalo-ferrando-alonso-54b77817a/)
