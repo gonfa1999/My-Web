@@ -1,53 +1,62 @@
-<!-- index.html -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gonzalo tryouts.</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Gonzalo Ferrando, ingeniero de software y robótica. Software embebido, sistemas autónomos, ROS y visión por computador.">
+  <meta name="theme-color" content="#101a2e">
+  <title>Gonzalo Ferrando | Software & Robotics Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/style.css">
-  
 </head>
 <body>
-  <header>
-    <h1>Página web de Gonzalo</h1>
-    <nav>
-      <a href="index.html">Principal</a>
-      <a href="htmls/planes.html">Planes</a>
-      <a href="htmls/sobre-mi.html">Sobre mí</a>
-      <a href="htmls/contactos.html">Contacto</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">GF<span>.</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html" aria-current="page" data-es="Inicio" data-en="Home">Inicio</a>
+      <a href="htmls/planes.html" data-es="Proyectos" data-en="Projects">Proyectos</a>
+      <a href="htmls/sobre-mi.html" data-es="Sobre mí" data-en="About me">Sobre mí</a>
+      <a href="htmls/contactos.html" data-es="Contacto" data-en="Contact">Contacto</a>
     </nav>
+    <button class="language-toggle" type="button" data-language-toggle aria-label="Switch to English">EN</button>
   </header>
-
-
-  <section id="principal">
-    <h2>Mi proyecto</h2>
-    <p>Este proyecto esta enfocado en el desarrollo de una página web en la que pueda desarrollar mis capacidades de programador e ingeniero. 
-      Aquí iré haciendo diferentes widgets para una página web, para más tarde implementarlos en la rama principal.
-    </p>
-  </section>
-
-
-  <main class="contenedor-imagen">
-    <img src="imgs/8x8.jpg" alt="Imagen principal" height="600">
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span><span class="lang-es">INGENIERÍA DE SOFTWARE · ROBÓTICA</span><span class="lang-en" hidden>SOFTWARE ENGINEERING · ROBOTICS</span></p>
+        <h1><span class="lang-es">Ingeniería de software para conectar el mundo digital y el físico.</span><span class="lang-en" hidden>Software engineering connecting the digital and physical worlds.</span></h1>
+        <p class="hero-lead"><span class="lang-es">Soy Gonzalo Ferrando, ingeniero de software con formación en robótica. Trabajo en el desarrollo de software y sistemas inteligentes, con experiencia en entornos de automoción, aviación no tripulada y defensa.</span><span class="lang-en" hidden>I'm Gonzalo Ferrando, a software engineer with a background in robotics. I work on software and intelligent systems, with experience across automotive, unmanned aviation and defence.</span></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="htmls/planes.html"><span class="lang-es">Ver proyectos</span><span class="lang-en" hidden>Explore projects</span><span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="htmls/contactos.html"><span class="lang-es">Contactar</span><span class="lang-en" hidden>Get in touch</span></a>
+        </div>
+      </div>
+      <div class="hero-aside">
+        <div class="monogram">GF<span>.</span></div>
+        <p class="aside-label">FOCUS AREAS</p>
+        <ul class="focus-list">
+          <li>Embedded software</li><li>Robotics & ROS</li><li>Computer vision</li><li>Autonomous systems</li>
+        </ul>
+      </div>
+      <div class="hero-index">01 <span>/</span> 04</div>
+    </section>
+    <section class="intro-grid section-shell">
+      <div><p class="eyebrow">01 — <span class="lang-es">ENFOQUE</span><span class="lang-en" hidden>APPROACH</span></p><h2><span class="lang-es">De la idea a sistemas que funcionan.</span><span class="lang-en" hidden>From ideas to systems that work.</span></h2></div>
+      <div><p><span class="lang-es">Mi trayectoria combina desarrollo de software, robótica y validación de sistemas. Me interesa abordar problemas técnicos desde distintas perspectivas, aprender nuevas herramientas y colaborar con equipos multidisciplinares para construir soluciones fiables.</span><span class="lang-en" hidden>My background combines software development, robotics and system validation. I enjoy approaching technical challenges from different perspectives, learning new tools and collaborating with multidisciplinary teams to build reliable solutions.</span></p><a class="text-link" href="htmls/sobre-mi.html"><span class="lang-es">Conoce mi trayectoria</span><span class="lang-en" hidden>Discover my background</span> ↗</a></div>
+    </section>
+    <section class="expertise-section section-shell">
+      <div class="section-heading"><div><p class="eyebrow">02 — EXPERTISE</p><h2><span class="lang-es">Áreas de trabajo</span><span class="lang-en" hidden>What I work on</span></h2></div></div>
+      <div class="expertise-grid">
+        <article class="expertise-card"><span class="card-number">01</span><h3><span class="lang-es">Software embebido</span><span class="lang-en" hidden>Embedded software</span></h3><p><span class="lang-es">Desarrollo y validación de software con C++, Python y herramientas de ingeniería.</span><span class="lang-en" hidden>Software development and validation using C++, Python and engineering toolchains.</span></p></article>
+        <article class="expertise-card"><span class="card-number">02</span><h3><span class="lang-es">Robótica y autonomía</span><span class="lang-en" hidden>Robotics & autonomy</span></h3><p><span class="lang-es">Integración de software, sensores y sistemas robóticos mediante ROS y ROS 2.</span><span class="lang-en" hidden>Integration of software, sensors and robotic systems with ROS and ROS 2.</span></p></article>
+        <article class="expertise-card"><span class="card-number">03</span><h3><span class="lang-es">Percepción e IA</span><span class="lang-en" hidden>Perception & AI</span></h3><p><span class="lang-es">Visión por computador, procesamiento de datos y percepción 3D.</span><span class="lang-en" hidden>Computer vision, data processing and 3D perception.</span></p></article>
+      </div>
+    </section>
+    <section class="cta-band section-shell"><div><p class="eyebrow">LET'S CONNECT</p><h2><span class="lang-es">¿Hablamos de tecnología?</span><span class="lang-en" hidden>Let's talk technology.</span></h2></div><a class="button button-light" href="htmls/contactos.html"><span class="lang-es">Ponte en contacto</span><span class="lang-en" hidden>Get in touch</span> ↗</a></section>
   </main>
-
-  <footer class="footer">
-    <div class="footer-left">
-      <h3>Gonzalo's tryouts.</h3>
-    </div>
-    <div class="footer-center">
-      <p>📍El Campello, Alicante</p>
-    </div>
-    <div class="footer-right">
-      <p><strong>Gonzalo Ferrando Alonso</strong></p>
-      <p>📞 +34 628 38 07 51</p>
-      <p>📧 gonfa1999@gmail.com</p>
-    </div>
-  </footer>
-
+  <footer class="site-footer"><a class="brand brand-light" href="index.html">GF<span>.</span></a><p>Software & Robotics Engineer</p><div><a href="htmls/contactos.html"><span class="lang-es">Contacto</span><span class="lang-en" hidden>Contact</span></a><span>© <span data-current-year>2026</span> Gonzalo Ferrando</span></div></footer>
   <script src="script.js"></script>
-
 </body>
 </html>
-
