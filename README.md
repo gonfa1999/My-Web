@@ -1,12 +1,45 @@
-# My first web page
+# Gonzalo Ferrando — Personal Portfolio
 
-La página web esta en:  [My Website](https://harryf6.github.io/WebSites/)
+Personal portfolio website showcasing my background, projects and interests in software engineering and robotics.
 
-# que es lo que tene que tener una página web para ser atractiva
-Tener un buen balance entre texto e imágenes
-Utilizar colores claros y contrastados
-Usar la tipografía adecuada
-Tener un diseño responsivo
-Tener un encabezado llamativo
-Tener un menú de navegación claro y fácil de usar
-Tener botones de llamada a la acción (CTA)
+**Live website:** https://harryf6.github.io/WebSites/
+
+## About
+
+The site brings together selected academic and personal projects, professional experience, technical interests and contact information. It is built with a lightweight stack so it can be hosted as a static website.
+
+## Technology
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+## Project structure
+
+```text
+.
+├── index.html
+├── htmls/
+│   ├── contactos.html
+│   ├── planes.html
+│   └── sobre-mi.html
+├── styles/
+│   ├── style.css
+│   └── contact.css
+├── imgs/
+└── script.js
+```
+
+## Run locally
+
+Clone the repository and open `index.html` in your browser. For a more representative local preview, serve the folder with a static HTTP server.
+
+## Deployment
+
+The website is published with GitHub Pages. Changes pushed to the configured publishing branch are deployed by GitHub Pages.
+
+## Author
+
+**Gonzalo Ferrando**  
+[GitHub](https://github.com/HarryF6) · [LinkedIn](https://www.linkedin.com/in/gonzalo-ferrando-alonso-54b77817a/)
