@@ -25,8 +25,7 @@ The site brings together selected academic and personal projects, professional e
 │   ├── planes.html
 │   └── sobre-mi.html
 ├── styles/
-│   ├── style.css
-│   └── contact.css
+│   └── style.css
 ├── imgs/
 └── script.js
 ```

@@ -4,11 +4,11 @@ Lista de mejoras pendientes para el portfolio. Marca cada casilla al completarla
 
 ## 🚀 Prioridad alta (rápidas y con impacto)
 
-- [ ] **Cargar las fuentes en todas las páginas.** Solo `index.html` carga Manrope y DM Sans; `sobre-mi.html`, `planes.html` y `contactos.html` se ven con la fuente del sistema.
-- [ ] **Completar la traducción ES/EN.** La lista "FOCUS AREAS" de la portada y varias etiquetas ("EXPERTISE", "LET'S CONNECT", "SELECTED WORK", "GET IN TOUCH"…) no cambian de idioma.
-- [ ] **Borrar archivos sin uso:** `styles/contact.css` (no se enlaza en ninguna página y además pisa el estilo global de `button`), `imgs/fisio.jpg` e `imgs/prog.jpg`.
-- [ ] **Favicon y etiquetas Open Graph** (`og:title`, `og:description`, `og:image`, Twitter card) para que el enlace se vea bien en LinkedIn y WhatsApp.
-- [ ] **Quitar el teléfono personal** de la página de contacto o protegerlo frente a bots.
+- [x] **Cargar las fuentes en todas las páginas.** Solo `index.html` carga Manrope y DM Sans; `sobre-mi.html`, `planes.html` y `contactos.html` se ven con la fuente del sistema.
+- [x] **Completar la traducción ES/EN.** La lista "FOCUS AREAS" de la portada y varias etiquetas ("EXPERTISE", "LET'S CONNECT", "SELECTED WORK", "GET IN TOUCH"…) no cambian de idioma.
+- [x] **Borrar archivos sin uso:** `styles/contact.css` (no se enlaza en ninguna página y además pisa el estilo global de `button`), `imgs/fisio.jpg` e `imgs/prog.jpg`.
+- [x] **Favicon y etiquetas Open Graph** (`og:title`, `og:description`, `og:image`, Twitter card) para que el enlace se vea bien en LinkedIn y WhatsApp.
+- [x] **Quitar el teléfono personal** de la página de contacto o protegerlo frente a bots.
 
 ## 📂 Contenido
 
