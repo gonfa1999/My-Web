@@ -15,7 +15,7 @@ Lista de mejoras pendientes para el portfolio. Marca cada casilla al completarla
 - [x] **Imágenes en los proyectos:** miniatura o GIF de cada demo. _(Falta la del robot manipulador pick & place: el vídeo no tiene un fotograma aprovechable.)_
 - [ ] **Enlaces a GitHub** en cada proyecto que tenga código; ahora casi todo enlaza a vídeos de LinkedIn (piden iniciar sesión).
 - [ ] **Etiquetas de tecnologías visibles** en cada tarjeta de proyecto.
-- [ ] **Botón "Descargar CV (PDF)"** en la portada y en "Sobre mí".
+- [x] **Botón "Descargar CV (PDF)"** en la portada y en "Sobre mí".
 - [ ] **Proyectos recientes:** describir el trabajo en Bertrandt / ETRAIR o añadir proyectos personales actuales (Go, cloud, ROS 2…).
 - [ ] **Sustituir frases genéricas** ("creativo, organizado, aprendo rápido") por logros concretos, con cifras si es posible.
 - [ ] Quitar o dar sentido al indicador "01 / 04" de la portada.
