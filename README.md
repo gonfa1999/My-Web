@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my background, projects and interests in software engineering and robotics.
 
-**Live website:** https://gonfa1999.github.io/My-Web/
+**Live website:** [https://gonfa1999.github.io/gfa_web/](https://gonfa1999.github.io/gfa_web/)
 
 ## About
 
